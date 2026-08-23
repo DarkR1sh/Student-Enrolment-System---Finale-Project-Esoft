@@ -21,6 +21,3 @@ Two tables,
    - `Admin` / `Skills@123`
    - `Rishon` / `Abcd123!`
 5. Press **F5** to run. You should land on the Login screen.
-
-That's it — no hard-coded drive letters. The connection string in `App.config` uses `|DataDirectory|`, so it works on any PC without editing paths.
-
