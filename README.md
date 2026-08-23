@@ -24,8 +24,3 @@ Two tables,
 
 That's it — no hard-coded drive letters. The connection string in `App.config` uses `|DataDirectory|`, so it works on any PC without editing paths.
 
-## Possible follow-ups (per your "Future Improvements")
-
-The Courses/Enrollment and Payment Gateway forms from your slides were shown as
-mockups only — no working code for them was in the deck, so they weren't
-included here. Say the word if you want a working version of those added too.
